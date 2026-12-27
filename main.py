@@ -1,3 +1,4 @@
+"""Houseplant excuse: petty, wounded, and formally resigning."""
 from pathlib import Path
 
 line = "I survived your singing and the cat; two weeks of your cousin 'checking in' from the doorway was where I drew the line."
